@@ -4,9 +4,9 @@
     <a href="https://arxiv.org/abs/2512.00997"><img src="https://img.shields.io/badge/arXiv-2512.00997-b31b1b.svg"></a>
 </p>
 
-IndiMathBench is a benchmark for evaluating automated theorem provers on 312 competition-level mathematics Olympiad problems formalized in Lean 4. All problems are produced through a structured Human–AI collaborative pipeline and are fully human-verified. The dataset is sourced from the Indian National Mathematics Olympiad (INMO) and the Regional Mathematics Olympiad (RMO), two long-running annual competitions in India.
+IndiMathBench is a fully human-verified benchmark for evaluating automated theorem provers on 312 competition-level mathematics Olympiad problems formalized in Lean 4. All problems are produced through a structured Human–AI collaborative pipeline and are fully human-verified. The dataset is sourced from the Indian National Mathematics Olympiad (INMO) and the Regional Mathematics Olympiad (RMO), two long-running annual math competitions in India.
 
-The benchmark contributes 98 new Geometry problems and 45 new Combinatorics problems, two domains that are underrepresented in existing formal-reasoning benchmarks. A public leaderboard for evaluation results will be released soon!
+The benchmark contributes 98 new Geometry problems and 45 new Combinatorics problems, two domains that are underrepresented in existing formal-reasoning benchmarks.
 
 For submissions or questions, please contact `parambiyani8@gmail.com`.
 Feedback is welcome; please open an issue if you find errors or would like to suggest improvements.
@@ -28,7 +28,7 @@ Feedback is welcome; please open an issue if you find errors or would like to su
 | DeepSeekProver V2 7B | ReAct 10 turns  | 24/312     |
 | GodelProver V2 8B    | ReAct 10 turns  | 36/312     |
 
-Detailed description of the 10 turn ReAct scaffold in out [paper](https://arxiv.org/abs/2512.00997)!
+Detailed description of the 10 turn ReAct scaffold in our [paper](https://arxiv.org/abs/2512.00997)!
 
 ## Citation
 The associated paper for IndiMathBench is available [here](https://arxiv.org/abs/2512.00997). Please consider citing if you find IndiMathBench useful:
@@ -44,3 +44,6 @@ The associated paper for IndiMathBench is available [here](https://arxiv.org/abs
       url={https://arxiv.org/abs/2512.00997}, 
 }
 ```
+
+## License
+This dataset is released under the Creative Commons Attribution 4.0 International (CC BY 4.0) license.
